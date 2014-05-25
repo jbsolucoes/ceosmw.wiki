@@ -64,7 +64,7 @@ Build and Run!
 
 **Linux**
 
-In linux project (ubuntu tested) needed use cthreads unit, by default use UseCThreads directive:
+In linux project (ubuntu tested) needs use cthreads unit, by default lazarus add UseCThreads directive:
 ```pascal
 uses
   {$IFDEF UNIX}{$IFDEF UseCThreads}
