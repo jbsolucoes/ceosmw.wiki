@@ -62,6 +62,8 @@ Build and Run!
 
 ![Server running](http://jbsolucoes.net/ceosmw/howto/server/serverrun.png)
 
+Source code for this tutorial: [http://jbsolucoes.net/ceosmw/howto/server/demoserver.zip](demoserver.zip)
+
 Best regards
 
 JB
