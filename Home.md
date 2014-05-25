@@ -6,6 +6,12 @@ TCeosServer - Server component to process JSONRPC requests. Compatible with all 
 
 TCeosClient - Component client that makes calls according to the server implementations.
 
+[How to install](https://github.com/jbsolucoes/ceosmw/wiki/How-to-install)
+
+[Tutorial Creating a Server](https://github.com/jbsolucoes/ceosmw/wiki/Tutorial---Creating-a-Server)
+
+[Tutorial Creating a Client](https://github.com/jbsolucoes/ceosmw/wiki/Tutorial-Creating-a-Client)
+
 This library is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 Thanks for Silvio Clecio (Brook Framework), Marcos Douglas (Greyhound) and Lazarus/FPC brazilian community!
