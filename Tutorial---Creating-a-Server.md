@@ -62,6 +62,20 @@ Build and Run!
 
 ![Server running](http://jbsolucoes.net/ceosmw/howto/server/serverrun.png)
 
+**Linux**
+
+In linux project (ubuntu tested) needed use cthreads unit, by default use UseCThreads directive:
+```pascal
+uses
+  {$IFDEF UNIX}{$IFDEF UseCThreads}
+  cthreads,
+  {$ENDIF}{$ENDIF}
+...
+```
+Thanks for Osvaldo T Crispim Filho
+
+**Download
+
 Source code for this tutorial: [demoserver.zip](http://jbsolucoes.net/ceosmw/howto/server/demoserver.zip)
 
 Best regards
