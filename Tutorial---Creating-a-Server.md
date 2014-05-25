@@ -70,11 +70,10 @@ uses
   {$IFDEF UNIX}{$IFDEF UseCThreads}
   cthreads,
   {$ENDIF}{$ENDIF}
-...
 ```
-Thanks for Osvaldo T Crispim Filho
+Thanks Osvaldo T Crispim Filho for the test and tip.
 
-**Download
+**Download**
 
 Source code for this tutorial: [demoserver.zip](http://jbsolucoes.net/ceosmw/howto/server/demoserver.zip)
 
