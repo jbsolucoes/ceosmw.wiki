@@ -5,9 +5,11 @@ Create a form with components:
 * TButton Stop
 * TMemo for log
 * TCeosServer
+
 ![Form with components](http://jbsolucoes.net/ceosmw/howto/server/componentsform.png)
 
 Set CeosServer1 properties:
+
 ![CeosServer1 properties](http://jbsolucoes.net/ceosmw/howto/server/ceosproperties.png)
 
 Create a procedure for log:
@@ -18,7 +20,8 @@ begin
 end;
 ```
 
-Assign event OnRequest in CeosServer1
+Assign event OnRequest in CeosServer1:
+
 ![CeosServer1 events](http://jbsolucoes.net/ceosmw/howto/server/ceosevents.png)
 
 Code for OnRequest (add fpjson in uses clause):
@@ -56,6 +59,7 @@ Button Stop OnClick:
 ```
 
 Build and Run!
+
 ![Server running](http://jbsolucoes.net/ceosmw/howto/server/serverrun.png)
 
 Best regards
