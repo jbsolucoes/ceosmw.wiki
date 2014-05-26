@@ -12,6 +12,8 @@ TCeosClient - Component client that makes calls according to the server implemen
 
 [Tutorial Creating a Client](https://github.com/jbsolucoes/ceosmw/wiki/Tutorial-Creating-a-Client)
 
+[Tutorial Creating Ajax Client ](https://github.com/jbsolucoes/ceosmw/wiki/Tutorial-Creating-Ajax-Client)
+
 This library is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 Thanks for Silvio Clecio (Brook Framework), Marcos Douglas (Greyhound) and Lazarus/FPC brazilian community!
