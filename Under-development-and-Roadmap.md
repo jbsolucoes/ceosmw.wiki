@@ -2,7 +2,7 @@
 
 ### Under development
 
-* Socket transport based Synapse.
+* Socket transport.
 * Connection Pool components - For the application server where you need to treat pool of connections to objects and database. Initially being developed for use with [Greyhound](https://github.com/mdbs99/Greyhound), SQLdb and Zeos.
 * JSON compression - Data compression for JSON requests and responses.
 * Web server - Load static web files.
