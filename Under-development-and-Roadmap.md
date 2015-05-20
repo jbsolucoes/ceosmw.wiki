@@ -2,11 +2,9 @@
 
 ### Under development
 
-* Socket transport.
-* Connection Pool components - For the application server where you need to treat pool of connections to objects and database. Initially being developed for use with [Greyhound](https://github.com/mdbs99/Greyhound), SQLdb and Zeos.
+* Connection Pool Database - For the application server where you need to treat pool of connections to objects and database. Initially being developed for use with [Greyhound](https://github.com/mdbs99/Greyhound), SQLdb and Zeos.
 * JSON compression - Data compression for JSON requests and responses.
-* Web server - Load static web files.
-* Brook Framework Interface - REST and Entity resources using [Brook Framework](http://silvioprog.github.io/brookframework/).
+* REST web service.
 
 ### Roadmap
 
