@@ -10,10 +10,11 @@
 
 * Objects and Datasets transfer - Objects, SQL Querys and Dataset transfers using JSON.
 * Client ID controller - Client ID and sessions controler, client location and status.
-* Methods by reference address - Just call a pascal function by JSONRPC Method name and Params.
+* _Methods by reference address - OK, implemented_.
 * Script Engine - Runtime load scripts.
 * Security - Transfer of encrypted data and SSL.
 * Socket transport - Socket transport for jsonrpc, binary and stable requests.
+* Plugins - Load third party plugins.
 
 Best regards
 
