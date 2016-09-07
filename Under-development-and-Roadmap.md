@@ -15,6 +15,7 @@
 * Security - Transfer of encrypted data and SSL.
 * Socket transport - Socket transport for jsonrpc, binary and stable requests.
 * Plugins - Load third party plugins.
+* jQuery Frameworks - jQuery UI, jqWidgets, DHtmlX, jTable...
 
 Best regards
 
